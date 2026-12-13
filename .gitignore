@@ -1,0 +1,12 @@
+# Large data files (download from Kaggle instead)
+data/raw/*
+data/clean/*
+
+# Personal notes and system files
+EDA Notes.rtf
+.DS_Store
+*.bak
+
+# Python/Jupyter
+.ipynb_checkpoints/
+__pycache__/
